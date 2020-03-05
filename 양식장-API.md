@@ -17,7 +17,7 @@
 ```json
 {
     "x-access-token": "<TOKEN>",
-    "Content-Type" : 'application/x-www-form-urlencoded'
+    "Content-Type" : "application/x-www-form-urlencoded"
 }
 ```
 
