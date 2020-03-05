@@ -1,1 +1,12 @@
-졸업 프로젝트 CENTRAS WEB SERVER API 문서입니다. 
+Base URL Endpoint : `http://<HOST>/`
+
+## Authorization & Headers
+```json
+{
+    "Authorization": "<TOKEN>"
+}
+```
+
+## 문서 목차
+1. [유저 API]
+2. [양식장 API]
