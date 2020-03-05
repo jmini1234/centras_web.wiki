@@ -73,16 +73,6 @@
 ```json
 {
     "message": "로그인 성공",
-    "user": {
-        "idx": 6,
-        "id": "a",
-        "pw": "34954ac8bde8e338615e39b48ddc8b2ce09b2a3ba656594c498dbcccfd1d3d2d33ecbc2d3b7e6166a309967ac737db91ecdec5660947741ac493d146e5b5abc2",
-        "nickname": "new nick",
-        "email": "new email",
-        "regist_date": "2020-02-05T15:03:27.000Z",
-        "login_date": "2020-02-09T06:16:02.000Z",
-        "salt": "506008305029"
-    },
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjYsImlkIjoiYSIsInNhbHQiOiI1MDYwMDgzMDUwMjkiLCJpYXQiOjE1ODEyMzIxODEsImV4cCI6MTU4MTIzNTc4MX0.rHpYo01i7lKcp2e_qW-IG5BqZLNiFbIQ1DO_aw8qTVk"
 }
 ```
