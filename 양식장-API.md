@@ -208,6 +208,12 @@
             "temp": 12,
             "update_time": "2020-02-02T14:22:04.000Z",
             "nursery_idx": 2
+        },
+        {
+            "idx": 3,
+            "temp": 30,
+            "update_time": "2020-02-03T14:22:04.000Z",
+            "nursery_idx": 2
         }
     ]
 }
@@ -244,6 +250,14 @@
             "m_num": 314,
             "l_num": 76,
             "update_time": "2020-02-02T02:22:04.000Z",
+            "nursery_idx": 2
+        },
+        {
+            "idx": 2,
+            "s_num": 234,
+            "m_num": 234,
+            "l_num": 43,
+            "update_time": "2020-02-02T06:22:04.000Z",
             "nursery_idx": 2
         }
     ]
