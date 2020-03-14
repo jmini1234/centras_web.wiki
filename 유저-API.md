@@ -102,7 +102,7 @@
 ```json
 {
     "x-access-token": "<TOKEN>",
-    "Content-Type" : 'application/x-www-form-urlencoded'
+    "Content-Type" : "application/x-www-form-urlencoded"
 }
 ```
 
@@ -149,7 +149,7 @@
 
 ```json
 {
-     'message' : '토큰 값을 입력해주세요'
+     "message" : "토큰 값을 입력해주세요"
 }
 ```
 
