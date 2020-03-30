@@ -1,16 +1,11 @@
-## user
+## esp
 
 #### 목차
 
-- `/users/sign_up/`
-- `/users/login/`
-- `/users/`
+- `/esp/`
+- `/esp/{pk}/size/`
 
-
-
-### /users/sign_up/
-
-
+### /esp/
 
 ### `POST`
 
@@ -18,18 +13,18 @@
 
 | KEY      | VALUE(Data Type) |
 | -------- | ---------------- |
-| id       | string           |
-| pw       | string           |
-| nickname | string           |
-| email    | string           |
+| ip       | string           |
+| size     | string           |
+
+(size 임시로 s,m,l)
 
 #### Response Format - Success
 
-회원 등록에 성공하면 다음의 데이터 리턴 `status 200`
+물고기 크기 업데이트에 성공하면 다음의 데이터 리턴 `status 200`
 
 ```json
 {
-    "message": "회원가입이 성공적으로 완료됐습니다."
+    "message": "크기 업데이트 성공"
 }
 ```
 
@@ -43,113 +38,38 @@
 }
 ```
 
-중복된 아이디가 있을 때 `status 400`
+잘못된 카메라 ip 주소가 입력 되었을 때 `status 400`
 
 ```json
 {
-    "message": "중복된 아이디입니다."
+     "message": "유효한 카메라가 아닙니다."
 }
 ```
 
 
 
-### /users/login/
+### /esp/{pk}/size/
 
-
+pk - nursery_id
 
 ### `POST`
 
-#### Request Format (x-www-form-urlencoded)
-
-| KEY  | VALUE(Data Type) |
-| ---- | ---------------- |
-| id   | string           |
-| pw   | string           |
-
 #### Response Format - Success
 
-회원 등록에 성공하면 다음의 데이터 리턴 `status 200`
+크기 측정 시작에 성공하면 다음의 데이터 리턴 `status 200`
 
 ```json
 {
-    "message": "로그인 성공",
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjYsImlkIjoiYSIsInNhbHQiOiI1MDYwMDgzMDUwMjkiLCJpYXQiOjE1ODEyMzIxODEsImV4cCI6MTU4MTIzNTc4MX0.rHpYo01i7lKcp2e_qW-IG5BqZLNiFbIQ1DO_aw8qTVk"
+    "message": "크기 측정 시작"
 }
 ```
 
 #### Response Format - Fail
 
-로그인에 실패하면 다음의 데이터 리턴 `status 400`
+크기 측정 시작에 실패하면 다음의 데이터 리턴 `status 400`
 
 ```json
 {
-    "message": "로그인 실패"
+    "error": "error ocurred"
 }
 ```
-
-
-
-### /users/
-
-
-
-### `PUT`
-
-토근 필요
-
-#### Authorization & Headers
-
-```json
-{
-    "x-access-token": "<TOKEN>",
-    "Content-Type" : "application/x-www-form-urlencoded"
-}
-```
-
-
-
-#### Request Format (x-www-form-urlencoded)
-
-| KEY      | VALUE(Data Type) |
-| -------- | ---------------- |
-| id       | string           |
-| pw       | string           |
-| nickname | string           |
-| email    | string           |
-
-#### Response Format - Success
-
-회원 수정에 성공하면 다음의 데이터 리턴 `status 200`
-
-```json
-{
-    "message": "회원정보 수정이 완료되었습니다."
-}
-```
-
-#### Response Format - Fail
-
-회원 등록에 실패하면 다음의 데이터 리턴 `status 400`
-
-```json
-{
-    "message": "error ocurred"
-}
-```
-
-토큰이 만료되면 다음의 데이터 리턴 `status 400`
-
-```json
-{
-    "message": "다시 로그인 해주세요"
-}
-```
-
-토큰이 없으면 다음의 데이터 리턴 `status 403`
-
-```json
-{
-     "message" : "토큰 값을 입력해주세요"
-}
-```
-
