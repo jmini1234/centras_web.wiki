@@ -320,6 +320,8 @@
 ```
 
 
+### /nursery/{idx}/streaming
+
 ### `POST`
 
 
