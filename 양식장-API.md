@@ -8,7 +8,8 @@
 - `/nursery/list/`
 - `/nursery/{idx}/temperature/`
 - `/nursery/{idx}/size/`
-- `/nursery/{idx}/streaming/`
+- `/nursery/{idx}/streaming/` [get]
+- `/nursery/{idx}/streaming/` [post]
 
 
 
@@ -315,6 +316,33 @@
 ```json
 {
     "message": "error ocurred"
+}
+```
+
+
+### `POST`
+
+
+#### Request Format (x-www-form-urlencoded)
+
+| KEY        | VALUE(Data Type) |
+| ---------- | ---------------- |
+| ip         | string           |
+
+
+#### Response Format - Success
+
+양식장 카메라 등록에 성공하면 다음의 데이터 리턴 `status 200`
+```json
+{
+    "streaming": results
+}
+```
+
+양식장 카메라 등록에 실패하면 다음의 데이터 리턴 `status 200`
+```json
+{
+    "error": err
 }
 ```
 
