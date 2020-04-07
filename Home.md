@@ -3,7 +3,7 @@ Base URL Endpoint : `http://<HOST>/`
 ## Authorization & Headers
 ```json
 {
-    "Authorization": "<TOKEN>"
+    "x-access-token": "<TOKEN>"
 }
 ```
 
