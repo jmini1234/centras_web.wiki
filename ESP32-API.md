@@ -15,6 +15,7 @@
 | -------- | ---------------- |
 | ip       | string           |
 | size     | string           |
+| isEnd    | int              |
 
 (size 임시로 s,m,l)
 
