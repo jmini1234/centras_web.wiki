@@ -337,7 +337,7 @@
 양식장 카메라 등록에 성공하면 다음의 데이터 리턴 `status 200`
 ```json
 {
-    "streaming": results
+    "streaming": "suceess streaming ip add"
 }
 ```
 
@@ -345,6 +345,12 @@
 ```json
 {
     "error": err
+}
+```
+양식장에 두 개이상의 카메라를 등록할 때 다음의 데이터 리턴 `status 200`
+```json
+{
+    "error": only two camera is valid
 }
 ```
 
