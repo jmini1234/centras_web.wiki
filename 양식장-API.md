@@ -6,7 +6,6 @@
 - `/nursery/{idx}/` [put]
 - `/nursery/{idx}/` [delete]
 - `/nursery/list/`
-- `/nursery/{idx}/temperature/`
 - `/nursery/{idx}/size/`
 - `/nursery/{idx}/streaming/` [get]
 - `/nursery/{idx}/streaming/` [post]
@@ -188,48 +187,6 @@
     "message": "error ocurred"
 }
 ```
-
-
-
-### /nursery/{idx}/temperature
-
-
-
-### `GET`
-
-#### Response Format - Success
-
-양식장 온도 조회에 성공하면 다음의 데이터 리턴 `status 200`
-
-```json
-{
-    "temperature": [
-        {
-            "idx": 1,
-            "temp": 12,
-            "update_time": "2020-02-02T14:22:04.000Z",
-            "nursery_idx": 2
-        },
-        {
-            "idx": 3,
-            "temp": 30,
-            "update_time": "2020-02-03T14:22:04.000Z",
-            "nursery_idx": 2
-        }
-    ]
-}
-```
-
-#### Response Format - Fail
-
-양식장 온도 조회에 실패하면 다음의 데이터 리턴 `status 400`
-
-```json
-{
-    "message": "error ocurred"
-}
-```
-
 
 
 ### /nursery/{idx}/size
