@@ -250,17 +250,14 @@
         {
             "idx": 1,
             "ip": "192.14.523",
-            "nursery_idx": 1
+            "nursery_idx": 1,
+            "name": "숭어 양식장 1 옆쪽 카메라",
         },
         {
             "idx": 2,
             "ip": "192.11.54",
-            "nursery_idx": 1
-        },
-        {
-            "idx": 3,
-            "ip": "192.88.43",
-            "nursery_idx": 1
+            "nursery_idx": 1,
+            "name": "숭어 양식장 1 앞쪽 카메라",
         }
     ]
 }
@@ -287,7 +284,7 @@
 | KEY        | VALUE(Data Type) |
 | ---------- | ---------------- |
 | ip         | string           |
-
+| name       | string           |
 
 #### Response Format - Success
 
